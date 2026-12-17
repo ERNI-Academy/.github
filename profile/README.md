@@ -19,11 +19,11 @@ We know that sometimes code doesn't speak for itself, so we try to do [Twitch se
 Check out our [Youtube channel](https://www.youtube.com/channel/UCkdDcxjml85-Ydn7Dc577WQ/featured) and latest videos:
 
 <!-- YOUTUBE-VIDEOS-LIST:START -->
-- [DevOpsDays BCN + ERNI](https://www.youtube.com/watch?v=ifykPeXNfAM)
-- [DevOpsDays Barcelona Meetup](https://www.youtube.com/watch?v=RnsMDlE_qzk)
+- [Stop Drowning in Information: Build Your Second Brain with LLM Wiki.](https://www.youtube.com/watch?v=SavrzhWmxvA)
+- [Unlocking Gemini Notebook: the Enterprise Power-User Masterclass](https://www.youtube.com/watch?v=EQAYw4nEsm0)
+- [Garbage in, garbage out. Speck-driven devlopment, now 100 times faster. DevOpsDays Barcelona Meetup.](https://www.youtube.com/watch?v=ifykPeXNfAM)
+- [Proxmox HCS &lpar;Home Cloud Services&rpar; - DevOpsDays BarcelonaMeetup](https://www.youtube.com/watch?v=RnsMDlE_qzk)
 - [IA en producción: gobernanza, observabilidad y ciberseguridad](https://www.youtube.com/watch?v=W44GdFEkqcY)
-- [IA en produccion: gobernanza, observabilidad y ciberseguridad](https://www.youtube.com/watch?v=SVzNtQGhVys)
-- [Masculino por defecto: sesgo de género en los datos clínicos y su impacto en la salud de las mujeres](https://www.youtube.com/watch?v=53y-qR4t8jQ)
 <!-- YOUTUBE-VIDEOS-LIST:END -->
 
 Also don't forget to check our next events ([remote and in-person](https://www.eventbrite.es/o/erni-30130841744)):
